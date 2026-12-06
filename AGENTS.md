@@ -36,9 +36,12 @@ runs under DOS and logs to `UNITTEST.LOG`.
    For file-format changes, run `FileFormatRoundtrip.tst` under DOSBox and
    check `UNITTEST.LOG`. Update README/CONTRIBUTING when formats or controls
    change.
-2. **Commit** (rules above) and **push**.
+2. **Commit** (rules above), **push** to a working branch and open a pull request to `main`.
 3. **Wait for CI** and fix until green. A pushed change isn't done while the
    workflow it triggered is red.
+   The pull request merges through the **merge train** once its gate run is green — the
+   owner's pull requests automatically, anybody else's after the owner comments `/merge`.
+   Never push to `main`, never merge by hand.
 
 ## Syntax & style
 
